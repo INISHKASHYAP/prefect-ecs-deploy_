@@ -41,5 +41,38 @@ The setup demonstrates Infrastructure as Code (IaC), container orchestration, IA
 ### 2. Clone the Repo
 ```bash
 git clone <your-repo-url>
-cd Prefect '''
+cd Prefect 
+```
+
+### 3. Initialize Terraform
+```
+terraform init
+```
+
+### 4. Deploy the infrastructure
+```
+terraform apply
+```
+### Verification
+#### Go to AWS ECS > Clusters > prefect-cluster to confirm the worker is running.
+
+#### Check Secrets Manager for the prefect-api-key.
+
+#### In Prefect Cloud, verify that the worker is registered in the ecs-work-pool.
+
+
+### Cleanup
+To destroy all resources:
+
+```
+terraform destroy
+```
+
+#### Feel free to connect:
+```
+
+ Author: Inish Kashyap
+ GitHub: inishkashyap
+ Email: inishkash@gmail.com
+```
 
