@@ -1,0 +1,6 @@
+aws_region = "us-east-1"
+prefect_api_key_value = "REPLACE_WITH_PREFECT_API_KEY"
+prefect_account_id = "REPLACE_WITH_PREFECT_ACCOUNT_ID"
+prefect_workspace_id = "REPLACE_WITH_PREFECT_WORKSPACE_ID"
+prefect_account_url = "https://api.prefect.io"
+prefect_api_key = "your-actual-prefect-api-key"
